@@ -17,7 +17,7 @@ Me chamo Gabriel Tiburcio, tenho 16 anos e nasci em Minas Gerais. Atualmente est
         <img 
             alt="Total de estrelas" 
             title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/Tiburcio-gb?color=%23E1AD0E&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+            src="https://custom-icon-badges.demolab.com/github/stars/Tiburcio-gb?color=%23E1AD0E&style=for-the-badge&labelColor=%23E1AD0E&logo=star&label=estrelas"
         />
 
 </p>
