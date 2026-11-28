@@ -1,6 +1,6 @@
 # 🧑🏾‍💻 Gabriel Tiburcio
 
-**`Cursando Programação`**
+**`Cursando DS`**
 
 Me chamo Gabriel Tiburcio, tenho 16 anos e nasci em Minas Gerais. Atualmente estou cursando o ensino médio e faço um curso técnico de Desenvolvimento de Sistemas na Proz Educação. Sempre gostei muito de tecnologia e ao pesquisar mais sobre, comecei a me interessar no ramo da programação. Vi a instituição na qual realizo o curso técnico como uma grande oportunidade de ingressar nesse mercado e venho buscando subir cada vez mais como desenvolvedor   
 
